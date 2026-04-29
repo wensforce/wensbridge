@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { MapPin, Phone, Mail, ExternalLink } from "lucide-react";
 
 // Inline SVG brand icons (lucide-react v1 removed social brand icons)
@@ -48,26 +49,32 @@ export function SiteFooter() {
           {/* Column 1 — Brand */}
           <div className="lg:col-span-1">
             <Link
-              href="/"
-              className="inline-flex items-center gap-3 mb-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md"
-              aria-label={`${COMPANY.name} — Home`}
-            >
-              <div className="w-9 h-9 rounded-md bg-accent flex items-center justify-center shrink-0">
-                <span className="text-primary font-bold text-base font-display">W</span>
+            href="/"
+            className="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md mb-2"
+            aria-label={`${COMPANY.name} — Home`}
+          >
+            <Image
+              src="/wensbridge-logo.png"
+              alt="Wensbridge"
+              width={48}
+              height={48}
+              className="w-12 h-12 shrink-0"
+              priority
+            />
+            <div className="leading-none">
+              <div className="font-logo uppercase text-[25px] text-white tracking-tight">
+                Wensbridge
               </div>
-              <div className="leading-none">
-                <div className="font-display font-bold text-base text-white">Wensbridge</div>
-                <div className="text-[9px] text-white/50 tracking-widest uppercase">International</div>
-              </div>
-            </Link>
-            <p className="text-sm text-white/70 leading-relaxed mb-6 max-w-[260px]">
+            </div>
+          </Link>
+            {/* <p className="text-sm text-white/70 leading-relaxed mb-6 max-w-[260px]">
               {COMPANY.tagline}
-            </p>
+            </p> */}
             <p className="text-xs text-white/50 leading-relaxed mb-6 max-w-[260px]">
               Real estate builder, developer, and land advisory firm operating across Vasai, Mumbai, and Pune.
             </p>
             {/* Social Links */}
-            <div className="flex items-center gap-3">
+            {/* <div className="flex items-center gap-3">
               {[
                 { href: SOCIAL_LINKS.linkedin, icon: LinkedInIcon, label: "LinkedIn" },
                 { href: SOCIAL_LINKS.instagram, icon: InstagramIcon, label: "Instagram" },
@@ -85,7 +92,7 @@ export function SiteFooter() {
                   <Icon className="w-3.5 h-3.5" aria-hidden="true" />
                 </a>
               ))}
-            </div>
+            </div> */}
           </div>
 
           {/* Column 2 — Services */}

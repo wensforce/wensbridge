@@ -33,6 +33,7 @@
   /* Typography */
   --font-sans:    var(--font-inter);
   --font-display: var(--font-playfair);
+  --font-logo:    var(--font-logo-var);
 
   /* Spacing scale override */
   --spacing-18:  4.5rem;

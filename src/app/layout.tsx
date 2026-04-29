@@ -6,6 +6,14 @@ import { COMPANY } from "@/lib/constants";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { WhatsAppFloat } from "@/components/layout/WhatsAppFloat";
+import localFont from 'next/font/local'
+
+
+const logoFont = localFont({
+  src: '../../fonts/bluehighway.woff2',
+  variable: '--font-logo-var',
+  display: 'swap',
+})
 
 const inter = Inter({
   subsets: ["latin"],
@@ -90,7 +98,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-IN"
-      className={`${inter.variable} ${playfair.variable}`}
+      className={`${inter.variable} ${playfair.variable} ${logoFont.variable}`}
     >
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />

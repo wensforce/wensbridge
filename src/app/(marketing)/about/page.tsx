@@ -30,25 +30,25 @@ export const metadata: Metadata = buildMetadata({
 // TODO: REPLACE_WITH_REAL_DATA
 const TEAM = [
   {
-    name:       "Placeholder Director",
-    role:       "Managing Director",
-    bio:        "Over 15 years of experience in real estate development and land advisory across Maharashtra. Specialises in plotted developments and title diligence for complex land parcels.",
-    image:      "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
-    linkedin:   "#",
+    name:       "Manoj Shinde",
+    role:       "Director",
+    bio:        "Oversees plotted development projects and land acquisition advisory. Background in civil engineering and project management with 15+ years in Mumbai real estate.",
+    // image:      "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+    // linkedin:   "#",
   },
   {
-    name:       "Placeholder Head",
-    role:       "Head — Advisory",
-    bio:        "Focuses on land acquisition advisory for HNI and institutional clients across the Vasai-Virar and Pune corridors. Background in revenue law and property valuation.",
-    image:      "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
-    linkedin:   "#",
+    name:       "Vikas Pandey",
+    role:       "Executive Director",
+    bio:        "Leads client advisory and transaction facilitation. Experienced in real estate finance and NRI property services, with a decade of experience in the Mumbai–Pune corridor.",
+    // image:      "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
+    // linkedin:   "#",
   },
   {
-    name:       "Placeholder Manager",
-    role:       "NRI Services Manager",
-    bio:        "Manages the firm's NRI client portfolio with structured advisory on FEMA-compliant property acquisition, POA, and post-purchase management.",
-    image:      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
-    linkedin:   "#",
+    name:       "Hassan Sheikh",
+    role:       "CEO",
+    bio:        "Guides overall strategy and operations. Brings 20 years of experience in real estate development, with a focus on plotted layouts and land advisory in Maharashtra.",
+    // image:      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+    // linkedin:   "#",
   },
 ];
 
@@ -68,11 +68,11 @@ export default function AboutPage() {
 
       <Hero
         headline="About Wensbridge International"
-        subheadline="A real estate builder, developer, and land advisory firm serving buyers, NRIs, and investors across the Mumbai–Pune corridor since 2020."
+        subheadline="A real estate builder, developer, and land advisory firm serving buyers, NRIs, and investors across the Mumbai–Pune corridor since 2019."
         imageSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1400&q=80"
         imageAlt="Professional real estate advisory meeting — Wensbridge team"
         variant="split"
-        badge="Est. 2020 · Fort, Mumbai"
+        badge="Est. 2019 · Fort, Mumbai"
       />
 
       {/* Breadcrumb */}
@@ -179,7 +179,7 @@ export default function AboutPage() {
                 key={member.name}
                 className="bg-white rounded-xl border border-neutral-200 overflow-hidden hover:shadow-[var(--shadow-card-hover)] transition-shadow"
               >
-                <div className="relative h-56 bg-neutral-100">
+                {/* <div className="relative h-56 bg-neutral-100">
                   <Image
                     src={member.image}
                     alt={`${member.name} — ${member.role} at Wensbridge International`}
@@ -187,12 +187,12 @@ export default function AboutPage() {
                     className="object-cover object-top"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
-                </div>
+                </div> */}
                 <div className="p-5">
                   <div className="text-xs font-semibold text-accent mb-1">{member.role}</div>
                   <h3 className="font-display font-bold text-lg text-primary mb-2">{member.name}</h3>
                   <p className="text-sm text-neutral-600 leading-relaxed mb-4">{member.bio}</p>
-                  <a
+                  {/* <a
                     href={member.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -201,7 +201,7 @@ export default function AboutPage() {
                   >
                     <LinkedInIcon className="w-3.5 h-3.5" />
                     LinkedIn Profile
-                  </a>
+                  </a> */}
                 </div>
               </div>
             ))}

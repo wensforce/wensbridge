@@ -34,7 +34,7 @@ export const PROJECTS: Project[] = [
       { label: "Plot Sizes",      value: "1,200 – 2,400 sq ft" },
       { label: "Total Area",      value: "Approx. 2.5 Acres" },
       { label: "Road Width",      value: "12 ft (internal), 30 ft (approach)" },
-      { label: "RERA No.",        value: "P51700000001" },
+      // { label: "RERA No.",        value: "P51700000001" },
       { label: "NA Conversion",   value: "Done" },
     ],
     landmarks: [
@@ -77,7 +77,7 @@ export const PROJECTS: Project[] = [
       { label: "Configurations",  value: "1 BHK & 2 BHK" },
       { label: "Carpet Area",     value: "400 – 750 sq ft" },
       { label: "Total Floors",    value: "G+6" },
-      { label: "RERA No.",        value: "P51700000002" },
+      // { label: "RERA No.",        value: "P51700000002" },
       { label: "Possession",      value: "Q4 2026" },
     ],
     landmarks: [
@@ -120,7 +120,7 @@ export const PROJECTS: Project[] = [
       { label: "Plot Sizes",    value: "1,500 – 3,000 sq ft" },
       { label: "Total Area",    value: "Approx. 3 Acres" },
       { label: "Road Width",    value: "24 ft (internal)" },
-      { label: "RERA No.",      value: "P52100000001" },
+      // { label: "RERA No.",      value: "P52100000001" },
       { label: "NA Conversion", value: "In Process" },
     ],
     landmarks: [

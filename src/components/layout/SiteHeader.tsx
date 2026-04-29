@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
 import { NAV_LINKS, COMPANY } from "@/lib/constants";
@@ -52,11 +53,16 @@ export function SiteHeader() {
             className="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-md"
             aria-label={`${COMPANY.name} — Home`}
           >
-            <div className="w-8 h-8 rounded-md bg-primary flex items-center justify-center shrink-0">
-              <span className="text-white font-bold text-sm tracking-tight font-display">W</span>
-            </div>
+            <Image
+              src="/wensbridge-logo.png"
+              alt="Wensbridge"
+              width={48}
+              height={48}
+              className="w-12 h-12 shrink-0"
+              priority
+            />
             <div className="leading-none">
-              <div className="font-display font-bold text-[15px] text-primary tracking-tight">
+              <div className="font-logo uppercase text-[25px] text-black tracking-tight">
                 Wensbridge
               </div>
               {/* <div className="text-[9px] text-neutral-500 tracking-widest uppercase">

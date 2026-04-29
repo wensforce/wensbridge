@@ -99,16 +99,16 @@ export default function ContactPage() {
               ))}
 
               {/* Map placeholder — TODO: embed real Google Map */}
-              <div className="rounded-xl overflow-hidden border border-neutral-200 h-48 bg-neutral-100 flex items-center justify-center">
+              
+              {/* <div className="rounded-xl overflow-hidden border border-neutral-200 h-48 bg-neutral-100 flex items-center justify-center">
                 <div className="text-center text-neutral-400 text-sm">
                   <MapPin className="w-6 h-6 mx-auto mb-1" aria-hidden="true" />
                   <p>Map embed</p>
                   <p className="text-xs mt-1">
-                    {/* TODO: REPLACE_WITH_REAL_GOOGLE_MAPS_EMBED */}
                     Add Google Maps iframe here
                   </p>
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Form */}

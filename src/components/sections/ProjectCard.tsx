@@ -56,10 +56,10 @@ export function ProjectCard({ project, className }: ProjectCardProps) {
         </h3>
 
         <div className="flex items-center justify-between pt-3 border-t border-white/15">
-          <div className="flex items-center gap-1.5 text-white/40 text-[10px] font-mono">
+          {/* <div className="flex items-center gap-1.5 text-white/40 text-[10px] font-mono">
             <Shield className="w-2.5 h-2.5" aria-hidden="true" />
             {project.reraNo}
-          </div>
+          </div> */}
           <Link
             href={`/projects/${project.slug}`}
             className="inline-flex items-center gap-1 text-xs font-semibold text-accent hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"

@@ -1,7 +1,7 @@
 import { COMPANY } from "@/lib/constants";
 
 const STATS = [
-  { value: "5+",   label: "Years Active",    detail: "Est. 2020" },
+  { value: "5+",   label: "Years Active",    detail: "Est. 2019" },
   { value: "3",    label: "Cities Served",   detail: "Vasai · Mumbai · Pune" },
   { value: "100+", label: "Clients Advised", detail: "Buyers, NRIs & HNIs" },
   { value: "3",    label: "Live Projects",   detail: "All RERA Registered" },

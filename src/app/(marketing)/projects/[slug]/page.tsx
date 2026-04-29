@@ -98,7 +98,7 @@ export default async function ProjectPage({ params }: Props) {
             <div className="lg:col-span-2 space-y-10">
 
               {/* RERA banner */}
-              <div className="flex items-center gap-3 bg-neutral-50 border border-neutral-200 rounded-xl px-5 py-4">
+              {/* <div className="flex items-center gap-3 bg-neutral-50 border border-neutral-200 rounded-xl px-5 py-4">
                 <Shield className="w-5 h-5 text-accent shrink-0" aria-hidden="true" />
                 <div>
                   <div className="text-xs text-neutral-500 uppercase tracking-wider">MahaRERA Registration No.</div>
@@ -113,7 +113,7 @@ export default async function ProjectPage({ params }: Props) {
                 >
                   Verify on MahaRERA ↗
                 </a>
-              </div>
+              </div> */}
 
               {/* Description */}
               <div>

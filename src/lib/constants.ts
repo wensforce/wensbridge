@@ -1,16 +1,16 @@
 // TODO: REPLACE_WITH_REAL_DATA — all placeholder values below
 
 export const COMPANY = {
-  name: "Wensbridge International Pvt Ltd",
-  shortName: "Wensbridge",
+  name: "WENSBRIDG PRIVATE LIMITED",
+  shortName: "WENSBRIDGE",
   tagline: "Building Trust. Developing Land. Delivering Value.",
   description:
-    "Wensbridge International Pvt Ltd is a real estate builder, developer, and land advisory firm operating across Vasai, Mumbai, and Pune — helping HNI buyers, NRIs, and investors make well-informed property decisions.",
+    "WENSBRIDG PRIVATE LIMITED is a real estate builder, developer, and land advisory firm operating across Vasai, Mumbai, and Pune — helping HNI buyers, NRIs, and investors make well-informed property decisions.",
   // cin: "U70100MH2024PTC000000",   // TODO: REPLACE_WITH_REAL_CIN
   // gstin: "27AABCW0000A1Z0",        // TODO: REPLACE_WITH_REAL_GSTIN
   // mahaRera: "P51700000000",        // TODO: REPLACE_WITH_REAL_MAHARERA_NO
   // credai: "CREDAI-MCHI Member",
-  // yearFounded: 2020,
+  yearFounded: 2019,
   citiesServed: ["Vasai", "Mumbai", "Pune"],
   email: "contact@wensbridge.com",
   contactEmail: "contact@wensbridge.com",
@@ -22,26 +22,26 @@ export const COMPANY = {
 export const OFFICES = [
   {
     label: "Registered Office",
-    address: "Office No. 001 & 002, Ground Floor, The Unity Mall (Formerly Dattani Mall) Papdi Vasai Station Road, Vasai West, Palghar – 401207, Maharashtra",
-    city: "Vasai",
-    mapUrl: "https://maps.google.com/?q=Vasai+Maharashtra", // TODO: REPLACE_WITH_REAL_MAP_URL
+    address: "Office No. 89, Level 2/1, 2nd Floor, Empire Building, Dr Dadabhai Naoroji Rd, opposite Chhatrapati Shivaji Maharaj Terminus, Azad Maidan, Fort, Mumbai, Maharashtra 400001",
+    city: "Mumbai",
+    mapUrl: "https://maps.google.com/?q=Mumbai+Maharashtra", // TODO: REPLACE_WITH_REAL_MAP_URL
     lat: 18.9338,
     lng: 72.8353,
     phone: COMPANY.phone,
     email: COMPANY.email,
     hours: "Mon – Sat: 10:00 AM – 7:00 PM",
   },
-  // {
-  //   label: "Branch Office — Vasai",
-  //   address: "Office No. 203, Shubham Business Hub, Vasai West, Palghar – 401202, Maharashtra",
-  //   city: "Vasai",
-  //   mapUrl: "https://maps.google.com/?q=Vasai+West+Maharashtra", // TODO: REPLACE_WITH_REAL_MAP_URL
-  //   lat: 19.3680,
-  //   lng: 72.8347,
-  //   phone: COMPANY.phone,
-  //   email: COMPANY.email,
-  //   hours: "Mon – Sat: 10:00 AM – 7:00 PM",
-  // },
+  {
+    label: "Proposed Site Office — Vasai",
+    address: "Office No. 001 & 002, Ground Floor, The Unity Mall (Formerly Dattani Mall) Papdi Vasai Station Road, Vasai West, Palghar – 401207, Maharashtra",
+    city: "Vasai",
+    mapUrl: "https://maps.google.com/?q=Vasai+Maharashtra", // TODO: REPLACE_WITH_REAL_MAP_URL
+    lat: 19.3680,
+    lng: 72.8347,
+    phone: COMPANY.phone,
+    email: COMPANY.email,
+    hours: "Mon – Sat: 10:00 AM – 7:00 PM",
+  },
 ] as const;
 
 export const SOCIAL_LINKS = {

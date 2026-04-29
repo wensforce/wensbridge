@@ -146,7 +146,7 @@ export default async function LocationPage({ params }: Props) {
               <div className="prose-brand">
                 <p>{location.description}</p>
                 <p>
-                  Our team has been active in the {location.name} market since {2020}, advising
+                  Our team has been active in the {location.name} market since {2019}, advising
                   buyers on site selection, title verification, and RERA compliance. We maintain
                   active coverage across{" "}
                   {location.areas.join(", ")}{" "}
