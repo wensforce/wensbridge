@@ -83,7 +83,7 @@ export default async function LocationPage({ params }: Props) {
   return (
     <>
       <JsonLd data={breadcrumbSchema(breadcrumbs)} />
-      <JsonLd data={localBusinessSchema(slug === "vasai" ? 1 : 0)} />
+      <JsonLd data={localBusinessSchema(0)} />
       {faqs.length > 0 && <JsonLd data={faqSchema(faqs)} />}
 
       {/* Hero */}
