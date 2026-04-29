@@ -9,7 +9,6 @@ export function organizationSchema() {
     url:     COMPANY.siteUrl,
     logo:    `${COMPANY.siteUrl}/images/logo.png`,
     description: COMPANY.description,
-    foundingDate: String(COMPANY.yearFounded),
     contactPoint: {
       "@type": "ContactPoint",
       telephone:   COMPANY.phone,
@@ -33,7 +32,7 @@ export function organizationSchema() {
   };
 }
 
-export function localBusinessSchema(officeIndex: 0 | 1 = 0) {
+export function localBusinessSchema(officeIndex: 0 = 0) {
   const office = OFFICES[officeIndex];
   return {
     "@context": "https://schema.org",

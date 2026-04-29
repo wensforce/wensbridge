@@ -91,12 +91,6 @@ export default function OGImage() {
             borderTop: "1px solid rgba(255,255,255,0.15)",
           }}
         >
-          <div style={{ fontSize: 14, color: "rgba(255,255,255,0.4)", fontFamily: "sans-serif" }}>
-            MahaRERA: {COMPANY.mahaRera}
-          </div>
-          <div style={{ fontSize: 14, color: "rgba(255,255,255,0.4)", fontFamily: "sans-serif" }}>
-            Est. {COMPANY.yearFounded}
-          </div>
           <div style={{ fontSize: 14, color: "#C9A961", fontFamily: "sans-serif", marginLeft: "auto" }}>
             wensbridge.in
           </div>
