@@ -47,7 +47,7 @@ const LOCATION_FAQS: Record<string, Array<{ question: string; answer: string }>>
     { question: "Are there upcoming infrastructure projects in Vasai-Virar?", answer: "The Virar-Alibaug Multimodal Corridor is a major ongoing infrastructure project that passes through the region. Additionally, metro extensions toward Virar, highway upgrades, and the RVNL rail line are at various stages. We recommend independently verifying project timelines through official government sources as these are subject to change." },
   ],
   mumbai: [
-    { question: "What types of real estate does Wensbridge handle in Mumbai?", answer: "In Mumbai, our services focus on: advisory for NRI property acquisitions in the western suburbs, facilitation of society redevelopment engagements, and land transactions in established business districts. We do not market speculative or unregistered properties." },
+    { question: "What types of real estate does WENSBRIDGE handle in Mumbai?", answer: "In Mumbai, our services focus on: advisory for NRI property acquisitions in the western suburbs, facilitation of society redevelopment engagements, and land transactions in established business districts. We do not market speculative or unregistered properties." },
     { question: "Can NRIs purchase property in Mumbai without being present?", answer: "Yes. Under FEMA, NRIs holding Indian passports can purchase immovable property in India. With a properly executed Power of Attorney (POA), the purchase and registration can be completed without the NRI being physically present. We assist in coordinating the POA process with empanelled advocates — however, each situation is unique and we recommend legal consultation specific to your circumstances." },
   ],
   pune: [

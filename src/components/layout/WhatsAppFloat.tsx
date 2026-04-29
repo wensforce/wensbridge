@@ -8,7 +8,7 @@ export function WhatsAppFloat() {
   const [visible, setVisible] = useState(false);
   const waNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || COMPANY.whatsapp.replace("+", "");
   const message  = encodeURIComponent(
-    "Hello, I'd like to learn more about Wensbridge's projects and services.",
+    "Hello, I'd like to learn more about WENSBRIDGE's projects and services.",
   );
   const href = `https://wa.me/${waNumber}?text=${message}`;
 

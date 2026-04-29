@@ -3,7 +3,7 @@ import { PROJECTS } from "@/lib/data";
 import { INSIGHTS } from "@/lib/data";
 import { LOCATION_SLUGS, SERVICE_SLUGS } from "@/lib/constants";
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://wensbridge.in";
+const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://wensbridge.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date().toISOString();

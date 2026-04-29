@@ -6,7 +6,7 @@ import type { Project, Insight, Location, Service } from "./types";
 export const PROJECTS: Project[] = [
   {
     slug:           "wensbridge-meadows-vasai",
-    title:          "Wensbridge Meadows",
+    title:          "WENSBRIDGE Meadows",
     location:       "Vasai West, Palghar",
     city:           "Vasai",
     type:           "Plotted",
@@ -16,7 +16,7 @@ export const PROJECTS: Project[] = [
     thumbnailImage: "https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=800&q=80",
     tagline:        "Premium plotted development — Vasai West, Coming 2026",
     description:
-      "Wensbridge Meadows is a thoughtfully planned plotted development located in the emerging residential corridor of Vasai West. The project offers NA-converted residential plots with clear title, wide internal roads, and essential infrastructure — designed for those who value ownership of land with long-term capital appreciation potential.",
+      "WENSBRIDGE Meadows is a thoughtfully planned plotted development located in the emerging residential corridor of Vasai West. The project offers NA-converted residential plots with clear title, wide internal roads, and essential infrastructure — designed for those who value ownership of land with long-term capital appreciation potential.",
     priceRange:     "₹ 45 – 80 Lakh (plot size dependent; RERA-registered pricing applies)",
     area:           "1,200 – 2,400 sq ft per plot",
     totalUnits:     48,
@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug:           "wensbridge-heights-virar",
-    title:          "Wensbridge Heights",
+    title:          "WENSBRIDGE Heights",
     location:       "Virar West, Palghar",
     city:           "Vasai",
     type:           "Residential",
@@ -59,7 +59,7 @@ export const PROJECTS: Project[] = [
     thumbnailImage: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
     tagline:        "1 & 2 BHK residences — Virar West, Coming 2026",
     description:
-      "Wensbridge Heights brings compact, well-designed 1 & 2 BHK apartments to the growing Virar West corridor. With proximity to the railway station and the expanding social infrastructure of Virar, this project is designed for first-time homebuyers and working professionals seeking ownership in a connected, affordable location.",
+      "WENSBRIDGE Heights brings compact, well-designed 1 & 2 BHK apartments to the growing Virar West corridor. With proximity to the railway station and the expanding social infrastructure of Virar, this project is designed for first-time homebuyers and working professionals seeking ownership in a connected, affordable location.",
     priceRange:     "₹ 35 – 65 Lakh (configuration dependent; RERA-registered pricing applies)",
     area:           "400 – 750 sq ft (carpet area)",
     totalUnits:     64,
@@ -92,7 +92,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug:           "wensbridge-greens-pune",
-    title:          "Wensbridge Greens",
+    title:          "WENSBRIDGE Greens",
     location:       "Hinjewadi Phase II, Pune",
     city:           "Pune",
     type:           "Plotted",
@@ -102,7 +102,7 @@ export const PROJECTS: Project[] = [
     thumbnailImage: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
     tagline:        "NA plots near Hinjewadi IT Hub — Coming 2026",
     description:
-      "Wensbridge Greens is a gated plotted development in the vicinity of Hinjewadi Phase II — Pune's premier IT and commercial district. The project offers investment-grade residential plots for professionals and investors seeking land ownership close to one of India's fastest-growing employment corridors.",
+      "WENSBRIDGE Greens is a gated plotted development in the vicinity of Hinjewadi Phase II — Pune's premier IT and commercial district. The project offers investment-grade residential plots for professionals and investors seeking land ownership close to one of India's fastest-growing employment corridors.",
     priceRange:     "₹ 60 – 1.2 Crore (plot size dependent; RERA-registered pricing applies)",
     area:           "1,500 – 3,000 sq ft per plot",
     totalUnits:     36,
@@ -145,7 +145,7 @@ export const INSIGHTS: Insight[] = [
     category:    "Legal & Compliance",
     coverImage:  "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80",
     author: {
-      name:   "Wensbridge Advisory Team",
+      name:   "WENSBRIDGE Advisory Team",
       role:   "Legal & Compliance",
       avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80",
     },
@@ -162,7 +162,7 @@ export const INSIGHTS: Insight[] = [
     category:    "Market Reports",
     coverImage:  "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80",
     author: {
-      name:   "Wensbridge Research Desk",
+      name:   "WENSBRIDGE Research Desk",
       role:   "Market Research",
       avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&q=80",
     },
@@ -179,7 +179,7 @@ export const INSIGHTS: Insight[] = [
     category:    "Legal & Compliance",
     coverImage:  "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=80",
     author: {
-      name:   "Wensbridge Advisory Team",
+      name:   "WENSBRIDGE Advisory Team",
       role:   "NRI Services",
       avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80",
     },
@@ -196,7 +196,7 @@ export const INSIGHTS: Insight[] = [
     category:    "Buyer's Tips",
     coverImage:  "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80",
     author: {
-      name:   "Wensbridge Advisory Team",
+      name:   "WENSBRIDGE Advisory Team",
       role:   "Due Diligence",
       avatar: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80",
     },
@@ -213,7 +213,7 @@ export const INSIGHTS: Insight[] = [
     category:    "Investment Guides",
     coverImage:  "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1200&q=80",
     author: {
-      name:   "Wensbridge Research Desk",
+      name:   "WENSBRIDGE Research Desk",
       role:   "Market Research",
       avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&q=80",
     },
@@ -247,7 +247,7 @@ export const LOCATIONS: Location[] = [
     name:        "Mumbai",
     tagline:     "Land advisory and transaction services across Mumbai's western suburbs and business districts",
     description:
-      "Mumbai remains India's premier real estate destination — from commercial land in the Fort district to residential projects in the western suburbs. Wensbridge's Mumbai operations focus on advisory services, land transactions, and society redevelopment in established and emerging micro-markets.",
+      "Mumbai remains India's premier real estate destination — from commercial land in the Fort district to residential projects in the western suburbs. WENSBRIDGE's Mumbai operations focus on advisory services, land transactions, and society redevelopment in established and emerging micro-markets.",
     heroImage:   "https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?w=1400&q=80",
     mapUrl:      "https://maps.google.com/?q=Mumbai,Maharashtra",
     highlights: [
@@ -302,8 +302,8 @@ export const SERVICES: Service[] = [
       "Possession letter with plot demarcation report",
     ],
     faqs: [
-      { question: "Is MahaRERA registration mandatory for plotted developments?", answer: "Yes. Under the Real Estate (Regulation and Development) Act 2016, any plotted development exceeding 500 sq mt of land area or comprising more than 8 plots must be registered with MahaRERA before marketing or sale. All Wensbridge plotted projects are registered accordingly." },
-      { question: "What is NA conversion and why does it matter?", answer: "NA (Non-Agricultural) conversion is a statutory order from the revenue department that converts agricultural land to a non-agricultural residential or commercial use. Buying agricultural land without NA conversion for residential purposes is legally problematic. Wensbridge's plotted projects have completed or are in the process of completing NA conversion before plot sales commence." },
+      { question: "Is MahaRERA registration mandatory for plotted developments?", answer: "Yes. Under the Real Estate (Regulation and Development) Act 2016, any plotted development exceeding 500 sq mt of land area or comprising more than 8 plots must be registered with MahaRERA before marketing or sale. All WENSBRIDGE plotted projects are registered accordingly." },
+      { question: "What is NA conversion and why does it matter?", answer: "NA (Non-Agricultural) conversion is a statutory order from the revenue department that converts agricultural land to a non-agricultural residential or commercial use. Buying agricultural land without NA conversion for residential purposes is legally problematic. WENSBRIDGE's plotted projects have completed or are in the process of completing NA conversion before plot sales commence." },
       { question: "Can NRIs purchase plotted land in India?", answer: "Yes. Non-Resident Indians (holding Indian passport) can purchase residential plotted land in India under FEMA guidelines. Persons of Indian Origin (PIO/OCI) may also purchase with certain conditions. Agricultural land, plantation properties, and farmhouses have separate restrictions. We recommend consulting a FEMA-compliant attorney for individual circumstances." },
     ],
   },
@@ -396,7 +396,7 @@ export const SERVICES: Service[] = [
     title:       "Society Redevelopment",
     tagline:     "Advisory and facilitation services for housing society redevelopment under Maharashtra's redevelopment frameworks",
     description:
-      "Ageing housing societies in Mumbai's western suburbs and beyond are candidates for redevelopment under Maharashtra's SRA scheme, self-redevelopment model, or open market developer engagement. Wensbridge provides advisory support to societies through the developer selection, negotiation, and documentation phases.",
+      "Ageing housing societies in Mumbai's western suburbs and beyond are candidates for redevelopment under Maharashtra's SRA scheme, self-redevelopment model, or open market developer engagement. WENSBRIDGE provides advisory support to societies through the developer selection, negotiation, and documentation phases.",
     heroImage:   "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1400&q=80",
     icon:        "building",
     steps: [

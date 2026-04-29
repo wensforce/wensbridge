@@ -8,9 +8,9 @@ import { COMPANY } from "@/lib/constants";
 import { Briefcase, MapPin } from "lucide-react";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Careers — Join Wensbridge International",
+  title: "Careers — Join WENSBRIDGE",
   description:
-    "Explore career opportunities at Wensbridge International Pvt Ltd — a growing real estate advisory firm operating across Vasai, Mumbai, and Pune.",
+    "Explore career opportunities at WENSBRIDGE Pvt Ltd — a growing real estate advisory firm operating across Vasai, Mumbai, and Pune.",
   canonical: "/careers",
 });
 
@@ -43,7 +43,7 @@ export default function CareersPage() {
           <div className="max-w-2xl">
             <div className="text-xs font-semibold text-accent uppercase tracking-widest mb-3">Careers</div>
             <h1 className="font-display font-bold text-3xl lg:text-4xl text-primary mb-4">
-              Join Wensbridge
+              Join WENSBRIDGE
             </h1>
             <p className="text-neutral-600 leading-relaxed">
               We&apos;re a small, growing team building a credible real estate advisory practice
@@ -101,7 +101,7 @@ export default function CareersPage() {
                   with real estate knowledge, strong ethics, and good communication skills.
                 </p>
                 <a
-                  href={`mailto:${COMPANY.contactEmail}?subject=General Application — Wensbridge Careers`}
+                  href={`mailto:${COMPANY.contactEmail}?subject=General Application — WENSBRIDGE Careers`}
                   className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary-dark transition-colors"
                 >
                   Send General Application
@@ -125,8 +125,8 @@ export default function CareersPage() {
       </section>
 
       <CTASection
-        headline="Questions About Working at Wensbridge?"
-        subheadline="Email us at contact@wensbridge.in — we're happy to share more about our culture and what we're building."
+        headline="Questions About Working at WENSBRIDGE?"
+        subheadline="Email us at contact@wensbridge.com — we're happy to share more about our culture and what we're building."
         primaryCta={{ label: "Email Us", href: `mailto:${COMPANY.contactEmail}` }}
         variant="neutral"
         showPhone={false}

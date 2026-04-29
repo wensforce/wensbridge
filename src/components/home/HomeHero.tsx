@@ -172,7 +172,7 @@ export function HomeHero() {
                       Latest Project
                     </div>
                     <div className="text-white font-display font-bold text-lg leading-tight">
-                      Wensbridge Meadows
+                      WENSBRIDGE Meadows
                     </div>
                     <div className="text-white/70 text-xs mt-0.5 flex items-center gap-1">
                       <MapPin className="w-3 h-3" aria-hidden="true" />
@@ -195,7 +195,7 @@ export function HomeHero() {
                   <Link
                     href="/projects/wensbridge-meadows-vasai"
                     className="ml-auto flex items-center gap-1 text-xs font-semibold text-accent hover:text-white transition-colors"
-                    aria-label="View Wensbridge Meadows project"
+                    aria-label="View WENSBRIDGE Meadows project"
                   >
                     View <ArrowRight className="w-3 h-3" aria-hidden="true" />
                   </Link>

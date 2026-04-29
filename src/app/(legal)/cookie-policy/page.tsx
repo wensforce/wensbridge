@@ -5,7 +5,7 @@ import { COMPANY } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Cookie Policy",
-  description: "Cookie policy for Wensbridge International — how we use cookies and how to manage your preferences.",
+  description: "Cookie policy for WENSBRIDGE — how we use cookies and how to manage your preferences.",
   canonical: "/cookie-policy",
 });
 
@@ -31,7 +31,7 @@ export default function CookiePolicyPage() {
           </p>
 
           <h2>How We Use Cookies</h2>
-          <p>We use the following categories of cookies on wensbridge.in:</p>
+          <p>We use the following categories of cookies on wensbridge.com:</p>
 
           <h3>Strictly Necessary Cookies</h3>
           <p>

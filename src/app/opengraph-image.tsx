@@ -92,7 +92,7 @@ export default function OGImage() {
           }}
         >
           <div style={{ fontSize: 14, color: "#C9A961", fontFamily: "sans-serif", marginLeft: "auto" }}>
-            wensbridge.in
+            wensbridge.com
           </div>
         </div>
       </div>

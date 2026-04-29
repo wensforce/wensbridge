@@ -1,11 +1,11 @@
 // TODO: REPLACE_WITH_REAL_DATA — all placeholder values below
 
 export const COMPANY = {
-  name: "WENSBRIDG PRIVATE LIMITED",
+  name: "WENSBRIDGE PRIVATE LIMITED",
   shortName: "WENSBRIDGE",
   tagline: "Building Trust. Developing Land. Delivering Value.",
   description:
-    "WENSBRIDG PRIVATE LIMITED is a real estate builder, developer, and land advisory firm operating across Vasai, Mumbai, and Pune — helping HNI buyers, NRIs, and investors make well-informed property decisions.",
+    "WENSBRIDGE PRIVATE LIMITED is a real estate builder, developer, and land advisory firm operating across Vasai, Mumbai, and Pune — helping HNI buyers, NRIs, and investors make well-informed property decisions.",
   // cin: "U70100MH2024PTC000000",   // TODO: REPLACE_WITH_REAL_CIN
   // gstin: "27AABCW0000A1Z0",        // TODO: REPLACE_WITH_REAL_GSTIN
   // mahaRera: "P51700000000",        // TODO: REPLACE_WITH_REAL_MAHARERA_NO

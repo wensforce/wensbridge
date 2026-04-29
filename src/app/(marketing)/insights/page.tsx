@@ -13,7 +13,7 @@ import { INSIGHT_CATEGORIES } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Insights — Real Estate Market Reports, Legal Guides & Investment Tips",
   description:
-    "Research, legal guides, and market reports from Wensbridge International on Maharashtra real estate — MahaRERA compliance, Vasai land market, NRI property, and more.",
+    "Research, legal guides, and market reports from WENSBRIDGE on Maharashtra real estate — MahaRERA compliance, Vasai land market, NRI property, and more.",
   keywords: ["real estate insights Maharashtra", "Vasai Virar market report", "MahaRERA guide", "NRI property India"],
   canonical: "/insights",
 });
@@ -32,7 +32,7 @@ export default function InsightsPage() {
         headline="Market Insights & Guides"
         subheadline="Research, regulatory updates, and practical guides to help buyers, NRIs, and investors navigate Maharashtra real estate with confidence."
         imageSrc="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1400&q=80"
-        imageAlt="Real estate research and market insights — Wensbridge Knowledge Centre"
+        imageAlt="Real estate research and market insights — WENSBRIDGE Knowledge Centre"
         variant="minimal"
         badge="Knowledge Centre"
       />

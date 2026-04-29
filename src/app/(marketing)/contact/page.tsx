@@ -10,8 +10,8 @@ import { COMPANY, OFFICES } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us — Schedule a Real Estate Consultation",
   description:
-    "Contact Wensbridge International for real estate advisory, project inquiries, land acquisition support, or NRI property services. Offices in Fort Mumbai and Vasai West.",
-  keywords: ["contact Wensbridge", "real estate consultation Mumbai", "property advisory Vasai", "NRI property India contact"],
+    "Contact WENSBRIDGE for real estate advisory, project inquiries, land acquisition support, or NRI property services. Offices in Fort Mumbai and Vasai West.",
+  keywords: ["contact WENSBRIDGE", "real estate consultation Mumbai", "property advisory Vasai", "NRI property India contact"],
   canonical: "/contact",
 });
 
@@ -58,7 +58,7 @@ export default function ContactPage() {
                   For quick queries, connect on WhatsApp. Typical response within a few hours.
                 </p>
                 <a
-                  href={`https://wa.me/${waNumber}?text=${encodeURIComponent("Hello, I'd like to enquire about Wensbridge real estate services.")}`}
+                  href={`https://wa.me/${waNumber}?text=${encodeURIComponent("Hello, I'd like to enquire about WENSBRIDGE real estate services.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2 bg-[#25D366] text-white text-sm font-semibold rounded-lg hover:bg-[#20bc5a] transition-colors"

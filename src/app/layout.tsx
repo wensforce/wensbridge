@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     "land advisory Vasai Palghar",
     "premium plots Mumbai Pune",
     "MahaRERA registered developer",
-    "Wensbridge International",
+    "WENSBRIDGE",
   ],
   authors: [{ name: COMPANY.name, url: COMPANY.siteUrl }],
   creator: COMPANY.name,

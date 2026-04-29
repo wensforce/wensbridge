@@ -17,8 +17,8 @@ export async function POST(request: NextRequest) {
     const { email } = parsed.data;
 
     const resendApiKey = process.env.RESEND_API_KEY;
-    const toEmail      = process.env.CONTACT_EMAIL_TO ?? "contact@wensbridge.in";
-    const fromEmail    = process.env.CONTACT_EMAIL_FROM ?? "website@wensbridge.in";
+    const toEmail      = process.env.CONTACT_EMAIL_TO ?? "contact@wensbridge.com";
+    const fromEmail    = process.env.CONTACT_EMAIL_FROM ?? "website@wensbridge.com";
 
     if (!resendApiKey) {
       console.log("[Newsletter] Would subscribe:", email);
@@ -35,7 +35,7 @@ export async function POST(request: NextRequest) {
       body: JSON.stringify({
         from:    fromEmail,
         to:      [toEmail],
-        subject: `[Wensbridge] New Newsletter Subscriber: ${email}`,
+        subject: `[WENSBRIDGE] New Newsletter Subscriber: ${email}`,
         html:    `<p>New subscriber: <strong>${email}</strong></p>`,
       }),
     });

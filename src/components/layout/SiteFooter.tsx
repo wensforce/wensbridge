@@ -55,7 +55,7 @@ export function SiteFooter() {
           >
             <Image
               src="/wensbridge-logo.png"
-              alt="Wensbridge"
+              alt="WENSBRIDGE"
               width={48}
               height={48}
               className="w-12 h-12 shrink-0"
@@ -63,7 +63,7 @@ export function SiteFooter() {
             />
             <div className="leading-none">
               <div className="font-logo uppercase text-[25px] text-white tracking-tight">
-                Wensbridge
+                WENSBRIDGE
               </div>
             </div>
           </Link>

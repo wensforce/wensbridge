@@ -7,7 +7,7 @@ import { COMPANY } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Privacy Policy — DPDPA 2023 Compliant",
-  description: "Privacy policy for Wensbridge International Pvt Ltd — how we collect, use, and protect your personal data under the Digital Personal Data Protection Act, 2023.",
+  description: "Privacy policy for WENSBRIDGE Pvt Ltd — how we collect, use, and protect your personal data under the Digital Personal Data Protection Act, 2023.",
   canonical: "/privacy-policy",
 });
 
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
           <h2>1. Who We Are</h2>
           <p>
             {COMPANY.name}, registered at Fort, Mumbai, is the Data Fiduciary
-            responsible for your personal data collected through this website (wensbridge.in).
+            responsible for your personal data collected through this website (wensbridge.com).
             Contact: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.
           </p>
 

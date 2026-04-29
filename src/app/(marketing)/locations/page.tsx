@@ -11,7 +11,7 @@ import { LOCATIONS } from "@/lib/data";
 export const metadata: Metadata = buildMetadata({
   title: "Locations — Vasai, Mumbai & Pune Real Estate Markets",
   description:
-    "Wensbridge operates across three distinct Maharashtra real estate markets: Vasai-Virar, Mumbai, and Pune. Explore market insights, infrastructure trends, and our projects in each location.",
+    "WENSBRIDGE operates across three distinct Maharashtra real estate markets: Vasai-Virar, Mumbai, and Pune. Explore market insights, infrastructure trends, and our projects in each location.",
   keywords: ["real estate Vasai", "property Mumbai", "plots Pune", "land Maharashtra", "real estate investment MMR"],
   canonical: "/locations",
 });

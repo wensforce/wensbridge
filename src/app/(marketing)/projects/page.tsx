@@ -11,7 +11,7 @@ import { PROJECTS } from "@/lib/data";
 export const metadata: Metadata = buildMetadata({
   title: "Projects — Plotted Developments & Residential Projects in Maharashtra",
   description:
-    "Browse Wensbridge International's MahaRERA-registered plotted developments and residential projects across Vasai, Mumbai, and Pune. All projects are RERA-registered and title-verified.",
+    "Browse WENSBRIDGE's MahaRERA-registered plotted developments and residential projects across Vasai, Mumbai, and Pune. All projects are RERA-registered and title-verified.",
   keywords: ["plotted development Vasai", "residential projects Virar", "NA plots Pune", "RERA registered projects Maharashtra"],
   canonical: "/projects",
 });

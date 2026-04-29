@@ -20,31 +20,38 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { COMPANY, OFFICES } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Wensbridge International — Real Estate Builder & Land Advisory",
+  title: "About WENSBRIDGE — Real Estate Builder & Land Advisory",
   description:
-    "Learn about Wensbridge International Pvt Ltd — our founding story, leadership team, registered offices, and approach to real estate advisory across Vasai, Mumbai, and Pune.",
-  keywords: ["about Wensbridge", "real estate advisory firm Mumbai", "land advisory Maharashtra", "MahaRERA developer"],
+    "Learn about WENSBRIDGE Pvt Ltd — our founding story, leadership team, registered offices, and approach to real estate advisory across Vasai, Mumbai, and Pune.",
+  keywords: ["about WENSBRIDGE", "real estate advisory firm Mumbai", "land advisory Maharashtra", "MahaRERA developer"],
   canonical: "/about",
 });
 
 // TODO: REPLACE_WITH_REAL_DATA
 const TEAM = [
   {
-    name:       "Manoj Shinde",
+    name:       "Shri Manoj Shinde",
     role:       "Director",
     bio:        "Oversees plotted development projects and land acquisition advisory. Background in civil engineering and project management with 15+ years in Mumbai real estate.",
     // image:      "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
     // linkedin:   "#",
   },
   {
-    name:       "Vikas Pandey",
+    name:       "Ms. Shabana Sayyad",
+    role:       "Director",
+    bio:        "Ms. Shabana Sayyad brings over 14 years of experience in property advisory and investment consulting, having held leadership roles at Square Yards, ANAROCK, and Betterhomes Dubai. Specializing in NRI advisory and resale market strategy,",
+    // image:      "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=80",
+    // linkedin:   "#",    
+  },
+  {
+    name:       "Shri Vikas Pandey",
     role:       "Executive Director",
     bio:        "Leads client advisory and transaction facilitation. Experienced in real estate finance and NRI property services, with a decade of experience in the Mumbai–Pune corridor.",
     // image:      "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
     // linkedin:   "#",
   },
   {
-    name:       "Hassan Sheikh",
+    name:       "Mr. Hassan Shaikh",
     role:       "CEO",
     bio:        "Guides overall strategy and operations. Brings 20 years of experience in real estate development, with a focus on plotted layouts and land advisory in Maharashtra.",
     // image:      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
@@ -67,10 +74,10 @@ export default function AboutPage() {
       <JsonLd data={breadcrumbSchema([{ name: "About", href: "/about" }])} />
 
       <Hero
-        headline="About Wensbridge International"
+        headline="About WENSBRIDGE Pvt. Ltd."
         subheadline="A real estate builder, developer, and land advisory firm serving buyers, NRIs, and investors across the Mumbai–Pune corridor since 2019."
         imageSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1400&q=80"
-        imageAlt="Professional real estate advisory meeting — Wensbridge team"
+        imageAlt="Professional real estate advisory meeting — WENSBRIDGE team"
         variant="split"
         badge="Est. 2019 · Fort, Mumbai"
       />
@@ -93,7 +100,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-neutral-600 leading-relaxed">
                 <p>
-                  Wensbridge International Pvt Ltd was incorporated in Mumbai with a clear focus: to
+                  WENSBRIDGE Pvt Ltd was incorporated in Mumbai with a clear focus: to
                   provide real estate buyers and investors in Maharashtra with advisory that prioritises
                   their interest — not the developer&apos;s or the broker&apos;s.
                 </p>
@@ -167,10 +174,9 @@ export default function AboutPage() {
             <h2 id="team-heading" className="font-display font-bold text-3xl text-primary mb-3">
               Leadership Team
             </h2>
-            <p className="text-neutral-600">
-              {/* TODO: REPLACE_WITH_REAL_DATA */}
+            {/* <p className="text-neutral-600">
               Placeholder bios — replace with actual leadership profiles, credentials, and LinkedIn URLs before launch.
-            </p>
+            </p> */}
           </header>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -182,7 +188,7 @@ export default function AboutPage() {
                 {/* <div className="relative h-56 bg-neutral-100">
                   <Image
                     src={member.image}
-                    alt={`${member.name} — ${member.role} at Wensbridge International`}
+                    alt={`${member.name} — ${member.role} at WENSBRIDGE`}
                     fill
                     className="object-cover object-top"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

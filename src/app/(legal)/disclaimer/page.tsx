@@ -7,7 +7,7 @@ import { COMPANY } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Disclaimer — Real Estate & Investment Disclosures",
-  description: "Important legal disclaimers and RERA disclosures for Wensbridge International Pvt Ltd.",
+  description: "Important legal disclaimers and RERA disclosures for WENSBRIDGE Pvt Ltd.",
   canonical: "/disclaimer",
   noIndex: false,
 });
@@ -31,7 +31,7 @@ export default function DisclaimerPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 prose-brand">
           <h2>General Disclaimer</h2>
           <p>
-            The information on this website is provided by {COMPANY.name} (&ldquo;Wensbridge&rdquo;,
+            The information on this website is provided by {COMPANY.name} (&ldquo;WENSBRIDGE&rdquo;,
             &ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) for general informational purposes
             only. It does not constitute legal, financial, investment, or real estate advice. You should
             not act or refrain from acting on the basis of any information on this website without

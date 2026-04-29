@@ -1,6 +1,6 @@
-# Wensbridge International — Corporate Website
+# WENSBRIDGE — Corporate Website
 
-Production-ready Next.js 15+ website for **Wensbridge International Pvt Ltd**.
+Production-ready Next.js 15+ website for **WENSBRIDGE Pvt Ltd**.
 
 ## Quick Start
 
@@ -14,7 +14,7 @@ npm run dev                   # http://localhost:3000
 
 | Variable | Description |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical URL (https://wensbridge.in) |
+| `NEXT_PUBLIC_SITE_URL` | Canonical URL (https://wensbridge.com) |
 | `RESEND_API_KEY` | Resend API key for contact form email delivery |
 | `CONTACT_EMAIL_TO` | Email to receive form submissions |
 | `CONTACT_EMAIL_FROM` | Verified sender email (Resend) |

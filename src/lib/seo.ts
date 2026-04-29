@@ -72,6 +72,6 @@ export const DEFAULT_KEYWORDS = [
   "NRI property services Mumbai",
   "land advisory Vasai Palghar",
   "premium plots Mumbai Pune",
-  "Wensbridge International",
+  "WENSBRIDGE",
   "MahaRERA registered developer",
 ];

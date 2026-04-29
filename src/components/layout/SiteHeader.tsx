@@ -55,7 +55,7 @@ export function SiteHeader() {
           >
             <Image
               src="/wensbridge-logo.png"
-              alt="Wensbridge"
+              alt="WENSBRIDGE"
               width={48}
               height={48}
               className="w-12 h-12 shrink-0"
@@ -63,7 +63,7 @@ export function SiteHeader() {
             />
             <div className="leading-none">
               <div className="font-logo uppercase text-[25px] text-black tracking-tight">
-                Wensbridge
+                WENSBRIDGE
               </div>
               {/* <div className="text-[9px] text-neutral-500 tracking-widest uppercase">
                 International
@@ -210,7 +210,7 @@ export function SiteHeader() {
         >
           <div className="flex items-center justify-between px-5 py-4 border-b border-neutral-100">
             <span className="font-display font-bold text-sm text-primary">
-              Wensbridge
+              WENSBRIDGE
             </span>
             <button
               onClick={() => setMobileOpen(false)}

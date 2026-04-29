@@ -50,9 +50,9 @@ export default async function ServicePage({ params }: Props) {
         headline={service.title}
         subheadline={service.tagline}
         imageSrc={service.heroImage}
-        imageAlt={`${service.title} — Wensbridge International services`}
+        imageAlt={`${service.title} — WENSBRIDGE services`}
         variant="split"
-        badge="Wensbridge Services"
+        badge="WENSBRIDGE Services"
         primaryCta={{ label: "Enquire Now", href: "/contact" }}
       />
 

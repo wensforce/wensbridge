@@ -5,7 +5,7 @@ import { COMPANY } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Terms of Use",
-  description: "Terms of use for the Wensbridge International website.",
+  description: "Terms of use for the WENSBRIDGE website.",
   canonical: "/terms-of-use",
 });
 
@@ -26,7 +26,7 @@ export default function TermsOfUsePage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 prose-brand">
           <h2>1. Acceptance of Terms</h2>
           <p>
-            By accessing or using wensbridge.in (&ldquo;the Website&rdquo;), you agree to be bound
+            By accessing or using wensbridge.com (&ldquo;the Website&rdquo;), you agree to be bound
             by these Terms of Use and our Privacy Policy. If you do not agree, please do not use
             the Website.
           </p>

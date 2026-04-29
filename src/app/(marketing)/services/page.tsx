@@ -13,7 +13,7 @@ import { SERVICES } from "@/lib/data";
 export const metadata: Metadata = buildMetadata({
   title: "Real Estate Services — Plotted Developments, Land Advisory & More",
   description:
-    "Wensbridge International offers plotted developments, land advisory, title diligence, NRI property services, and society redevelopment advisory across Maharashtra.",
+    "WENSBRIDGE offers plotted developments, land advisory, title diligence, NRI property services, and society redevelopment advisory across Maharashtra.",
   keywords: ["real estate services Maharashtra", "plotted development Vasai", "land advisory Mumbai", "title diligence Maharashtra", "NRI property India"],
   canonical: "/services",
 });
@@ -27,7 +27,7 @@ export default function ServicesPage() {
         headline="Our Services"
         subheadline="From RERA-registered plotted developments to independent land advisory and NRI property services — a full spectrum of real estate services across Maharashtra."
         imageSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1400&q=80"
-        imageAlt="Real estate advisory consultation — Wensbridge International services"
+        imageAlt="Real estate advisory consultation — WENSBRIDGE services"
         variant="minimal"
         badge="Maharashtra · Vasai · Mumbai · Pune"
       />

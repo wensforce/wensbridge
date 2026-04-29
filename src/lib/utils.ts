@@ -28,7 +28,7 @@ export function truncate(text: string, maxLength: number): string {
 }
 
 export function absoluteUrl(path: string): string {
-  const base = process.env.NEXT_PUBLIC_SITE_URL || "https://wensbridge.in";
+  const base = process.env.NEXT_PUBLIC_SITE_URL || "https://wensbridge.com";
   return `${base}${path}`;
 }
 
