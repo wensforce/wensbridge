@@ -22,7 +22,7 @@ export interface Project {
   city:           ProjectCity;
   type:           ProjectType;
   status:         ProjectStatus;
-  reraNo:         string;
+  reraNo?:        string;
   heroImage:      string;
   thumbnailImage: string;
   tagline:        string;

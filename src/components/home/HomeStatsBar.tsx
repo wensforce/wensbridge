@@ -1,10 +1,10 @@
 import { COMPANY } from "@/lib/constants";
 
 const STATS = [
-  { value: "5+",   label: "Years Active",    detail: "Est. 2019" },
-  { value: "3",    label: "Cities Served",   detail: "Vasai · Mumbai · Pune" },
-  { value: "100+", label: "Clients Advised", detail: "Buyers, NRIs & HNIs" },
-  { value: "3",    label: "Live Projects",   detail: "All RERA Registered" },
+  { value: "2025", label: "Incorporated",        detail: "Mumbai, Maharashtra" },
+  { value: "3",    label: "Cities Served",       detail: "Vasai · Mumbai · Pune" },
+  { value: "15+", label: "Years\u2019 Experience", detail: "Director\u2019s prior professional roles" },
+  { value: "3",    label: "Active Assignments",  detail: "Vasai · Mumbai · Pune" },
 ];
 
 export function HomeStatsBar() {
@@ -37,7 +37,7 @@ export function HomeStatsBar() {
             </p>
             <footer className="flex items-center gap-3">
               <div className="w-px h-6 bg-accent" aria-hidden="true" />
-              <cite className="not-italic text-white/50 text-sm">{COMPANY.name} — Founding Principles</cite>
+              <cite className="not-italic text-white/50 text-sm">{COMPANY.name}</cite>
             </footer>
           </blockquote>
 

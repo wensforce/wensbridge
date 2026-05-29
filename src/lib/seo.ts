@@ -73,5 +73,4 @@ export const DEFAULT_KEYWORDS = [
   "land advisory Vasai Palghar",
   "premium plots Mumbai Pune",
   "WENSBRIDGE",
-  "MahaRERA registered developer",
 ];

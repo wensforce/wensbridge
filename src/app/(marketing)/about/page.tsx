@@ -75,11 +75,11 @@ export default function AboutPage() {
 
       <Hero
         headline="About WENSBRIDGE Pvt. Ltd."
-        subheadline="A real estate builder, developer, and land advisory firm serving buyers, NRIs, and investors across the Mumbai–Pune corridor since 2019."
+        subheadline="A real estate builder, developer, and land advisory firm serving buyers, NRIs, and investors across the Mumbai–Pune corridor."
         imageSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1400&q=80"
         imageAlt="Professional real estate advisory meeting — WENSBRIDGE team"
         variant="split"
-        badge="Est. 2019 · Fort, Mumbai"
+        badge="Incorporated 2025 · Fort, Mumbai"
       />
 
       {/* Breadcrumb */}
@@ -100,7 +100,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-neutral-600 leading-relaxed">
                 <p>
-                  WENSBRIDGE Pvt Ltd was incorporated in Mumbai with a clear focus: to
+                  WENSBRIDGE Pvt Ltd was incorporated in Mumbai in 2025 with a clear focus: to
                   provide real estate buyers and investors in Maharashtra with advisory that prioritises
                   their interest — not the developer&apos;s or the broker&apos;s.
                 </p>
@@ -116,8 +116,9 @@ export default function AboutPage() {
                   (for plotted and residential investments).
                 </p>
                 <p>
-                  We are registered with MahaRERA and maintain compliance with all applicable real
-                  estate regulations in Maharashtra. Our clients include first-time homebuyers, NRIs
+                  All projects will be registered with MahaRERA before any marketing or sales
+                  activity commences, in full compliance with applicable real estate regulations
+                  in Maharashtra. Our clients include first-time homebuyers, NRIs
                   seeking to invest in India, and family offices evaluating land parcels.
                 </p>
               </div>

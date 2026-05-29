@@ -10,7 +10,7 @@ export const COMPANY = {
   // gstin: "27AABCW0000A1Z0",        // TODO: REPLACE_WITH_REAL_GSTIN
   // mahaRera: "P51700000000",        // TODO: REPLACE_WITH_REAL_MAHARERA_NO
   // credai: "CREDAI-MCHI Member",
-  yearFounded: 2019,
+  yearFounded: 2025,
   citiesServed: ["Vasai", "Mumbai", "Pune"],
   email: "contact@wensbridge.com",
   contactEmail: "contact@wensbridge.com",
@@ -27,17 +27,6 @@ export const OFFICES = [
     mapUrl: "https://maps.google.com/?q=Mumbai+Maharashtra", // TODO: REPLACE_WITH_REAL_MAP_URL
     lat: 18.9338,
     lng: 72.8353,
-    phone: COMPANY.phone,
-    email: COMPANY.email,
-    hours: "Mon – Sat: 10:00 AM – 7:00 PM",
-  },
-  {
-    label: "Proposed Site Office — Vasai",
-    address: "Office No. 001 & 002, Ground Floor, The Unity Mall (Formerly Dattani Mall) Papdi Vasai Station Road, Vasai West, Palghar – 401207, Maharashtra",
-    city: "Vasai",
-    mapUrl: "https://maps.google.com/?q=Vasai+Maharashtra", // TODO: REPLACE_WITH_REAL_MAP_URL
-    lat: 19.3680,
-    lng: 72.8347,
     phone: COMPANY.phone,
     email: COMPANY.email,
     hours: "Mon – Sat: 10:00 AM – 7:00 PM",
@@ -95,7 +84,7 @@ export const FOOTER_LINKS = {
   ],
 } as const;
 
-export const PROJECT_STATUSES = ["Ongoing", "Upcoming", "Delivered"] as const;
+export const PROJECT_STATUSES = ["Ongoing", "Upcoming", "Delivered", "Prospective"] as const;
 export const PROJECT_TYPES    = ["Plotted", "Residential", "Commercial"] as const;
 export const PROJECT_CITIES   = ["Vasai", "Mumbai", "Pune"] as const;
 

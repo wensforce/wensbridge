@@ -10,11 +10,10 @@ export const PROJECTS: Project[] = [
     location:       "Vasai West, Palghar",
     city:           "Vasai",
     type:           "Plotted",
-    status:         "Upcoming",
-    reraNo:         "P51700000001", // TODO: REPLACE_WITH_REAL_RERA_NO
+    status:         "Prospective",
     heroImage:      "https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=1400&q=80",
     thumbnailImage: "https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=800&q=80",
-    tagline:        "Premium plotted development — Vasai West, Coming 2026",
+    tagline:        "Plotted development study — Vasai West corridor",
     description:
       "WENSBRIDGE Meadows is a thoughtfully planned plotted development located in the emerging residential corridor of Vasai West. The project offers NA-converted residential plots with clear title, wide internal roads, and essential infrastructure — designed for those who value ownership of land with long-term capital appreciation potential.",
     priceRange:     "₹ 45 – 80 Lakh (plot size dependent; RERA-registered pricing applies)",
@@ -53,11 +52,10 @@ export const PROJECTS: Project[] = [
     location:       "Virar West, Palghar",
     city:           "Vasai",
     type:           "Residential",
-    status:         "Upcoming",
-    reraNo:         "P51700000002", // TODO: REPLACE_WITH_REAL_RERA_NO
+    status:         "Prospective",
     heroImage:      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1400&q=80",
     thumbnailImage: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-    tagline:        "1 & 2 BHK residences — Virar West, Coming 2026",
+    tagline:        "Residential development study — Virar West corridor",
     description:
       "WENSBRIDGE Heights brings compact, well-designed 1 & 2 BHK apartments to the growing Virar West corridor. With proximity to the railway station and the expanding social infrastructure of Virar, this project is designed for first-time homebuyers and working professionals seeking ownership in a connected, affordable location.",
     priceRange:     "₹ 35 – 65 Lakh (configuration dependent; RERA-registered pricing applies)",
@@ -96,11 +94,10 @@ export const PROJECTS: Project[] = [
     location:       "Hinjewadi Phase II, Pune",
     city:           "Pune",
     type:           "Plotted",
-    status:         "Upcoming",
-    reraNo:         "P52100000001", // TODO: REPLACE_WITH_REAL_RERA_NO
+    status:         "Prospective",
     heroImage:      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1400&q=80",
     thumbnailImage: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
-    tagline:        "NA plots near Hinjewadi IT Hub — Coming 2026",
+    tagline:        "Plotted development study — near Hinjewadi IT Hub",
     description:
       "WENSBRIDGE Greens is a gated plotted development in the vicinity of Hinjewadi Phase II — Pune's premier IT and commercial district. The project offers investment-grade residential plots for professionals and investors seeking land ownership close to one of India's fastest-growing employment corridors.",
     priceRange:     "₹ 60 – 1.2 Crore (plot size dependent; RERA-registered pricing applies)",
@@ -281,7 +278,7 @@ export const SERVICES: Service[] = [
   {
     slug:        "plotted-developments",
     title:       "Plotted Developments",
-    tagline:     "NA-converted residential plots with clear title, planned infrastructure, and MahaRERA registration",
+    tagline:     "NA-converted residential plots with clear title, planned infrastructure, and RERA compliance before launch",
     description:
       "We develop and market RERA-registered plotted layouts across Vasai, Virar, and Pune's emerging corridors. Every project undergoes thorough title diligence before launch, ensuring buyers receive clear, encumbrance-free land ownership with documented approvals.",
     heroImage:   "https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=1400&q=80",
@@ -294,7 +291,7 @@ export const SERVICES: Service[] = [
       { step: 5, title: "Handover", description: "Individual sale deeds executed and plots handed over with full documentation within committed timelines." },
     ],
     deliverables: [
-      "MahaRERA registered project certificate",
+      "MahaRERA registration certificate (obtained before commencement of marketing)",
       "NA conversion order (7/12 extract showing NA zone)",
       "Layout approval from competent authority",
       "Encumbrance-free title (verified by empanelled advocate)",
@@ -302,7 +299,7 @@ export const SERVICES: Service[] = [
       "Possession letter with plot demarcation report",
     ],
     faqs: [
-      { question: "Is MahaRERA registration mandatory for plotted developments?", answer: "Yes. Under the Real Estate (Regulation and Development) Act 2016, any plotted development exceeding 500 sq mt of land area or comprising more than 8 plots must be registered with MahaRERA before marketing or sale. All WENSBRIDGE plotted projects are registered accordingly." },
+      { question: "Is MahaRERA registration mandatory for plotted developments?", answer: "Yes. Under the Real Estate (Regulation and Development) Act 2016, any plotted development exceeding 500 sq mt of land area or comprising more than 8 plots must be registered with MahaRERA before marketing or sale. WENSBRIDGE will obtain MahaRERA registration before commencing any marketing or sales activity on its plotted projects." },
       { question: "What is NA conversion and why does it matter?", answer: "NA (Non-Agricultural) conversion is a statutory order from the revenue department that converts agricultural land to a non-agricultural residential or commercial use. Buying agricultural land without NA conversion for residential purposes is legally problematic. WENSBRIDGE's plotted projects have completed or are in the process of completing NA conversion before plot sales commence." },
       { question: "Can NRIs purchase plotted land in India?", answer: "Yes. Non-Resident Indians (holding Indian passport) can purchase residential plotted land in India under FEMA guidelines. Persons of Indian Origin (PIO/OCI) may also purchase with certain conditions. Agricultural land, plantation properties, and farmhouses have separate restrictions. We recommend consulting a FEMA-compliant attorney for individual circumstances." },
     ],

@@ -75,8 +75,12 @@ export function HomeProjectsShowcase() {
                     <div className="text-white font-semibold text-sm">{featured.possession}</div>
                   </div>
                   <div className="ml-auto flex items-center gap-1.5 text-white/40 text-xs">
-                    <Shield className="w-3 h-3" aria-hidden="true" />
-                    {featured.reraNo}
+                    {featured.reraNo && (
+                      <>
+                        <Shield className="w-3 h-3" aria-hidden="true" />
+                        {featured.reraNo}
+                      </>
+                    )}
                   </div>
                 </div>
               </div>

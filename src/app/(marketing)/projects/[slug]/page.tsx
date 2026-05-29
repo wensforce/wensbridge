@@ -163,7 +163,9 @@ export default async function ProjectPage({ params }: Props) {
               {/* RERA price disclosure */}
               <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 text-sm text-amber-800">
                 <strong>Pricing Disclosure:</strong> {project.priceRange}. This is an indicative range only.
-                Legally binding pricing as per MahaRERA registration (Reg. No. {project.reraNo}) applies.
+                {project.reraNo
+                  ? ` Legally binding pricing as per MahaRERA registration (Reg. No. ${project.reraNo}) applies.`
+                  : " Final pricing will be as per RERA-registered schedule of rates once registration is obtained before launch."}
                 All pricing is subject to stamp duty, registration charges, and applicable taxes.
               </div>
             </div>

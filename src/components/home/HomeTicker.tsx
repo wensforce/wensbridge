@@ -1,13 +1,12 @@
 "use client";
 
 const ITEMS = [
-  "MahaRERA Registered Projects",
-  "5+ Years of Advisory",
-  "100+ Clients Advised",
+  "Incorporated 2025",
+  "15+ Years of Director\u2019s Experience",
+  "Director\u2019s Advisory: 100+ Engagements",
   "Title-First Approach",
   "3 Cities Covered",
   "NRI-Friendly Process",
-  "CREDAI Member",
   "Independent Advisory",
   "Clear Title Guaranteed",
   "Transparent Pricing",
