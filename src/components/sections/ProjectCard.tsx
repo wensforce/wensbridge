@@ -5,9 +5,10 @@ import { cn } from "@/lib/utils";
 import type { Project } from "@/lib/types";
 
 const STATUS_STYLES: Record<Project["status"], string> = {
-  Ongoing:   "bg-accent text-primary",
-  Upcoming:  "bg-white/20 text-white border border-white/30",
-  Delivered: "bg-white/15 text-white/80 border border-white/20",
+  Ongoing:     "bg-accent text-primary",
+  Upcoming:    "bg-white/20 text-white border border-white/30",
+  Delivered:   "bg-white/15 text-white/80 border border-white/20",
+  Prospective: "bg-white/10 text-white/70 border border-white/20",
 };
 
 interface ProjectCardProps {

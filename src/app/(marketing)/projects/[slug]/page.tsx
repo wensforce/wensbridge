@@ -32,9 +32,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const STATUS_BADGE: Record<string, string> = {
-  Ongoing:   "bg-green-50 text-green-700 border-green-200",
-  Upcoming:  "bg-amber-50 text-amber-700 border-amber-200",
-  Delivered: "bg-neutral-100 text-neutral-600 border-neutral-200",
+  Ongoing:     "bg-green-50 text-green-700 border-green-200",
+  Upcoming:    "bg-amber-50 text-amber-700 border-amber-200",
+  Delivered:   "bg-neutral-100 text-neutral-600 border-neutral-200",
+  Prospective: "bg-blue-50 text-blue-700 border-blue-200",
 };
 
 export default async function ProjectPage({ params }: Props) {

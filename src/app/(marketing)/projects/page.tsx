@@ -18,9 +18,10 @@ export const metadata: Metadata = buildMetadata({
 
 export default function ProjectsPage() {
   const byStatus = {
-    Ongoing:   PROJECTS.filter((p) => p.status === "Ongoing"),
-    Upcoming:  PROJECTS.filter((p) => p.status === "Upcoming"),
-    Delivered: PROJECTS.filter((p) => p.status === "Delivered"),
+    Ongoing:     PROJECTS.filter((p) => p.status === "Ongoing"),
+    Upcoming:    PROJECTS.filter((p) => p.status === "Upcoming"),
+    Prospective: PROJECTS.filter((p) => p.status === "Prospective"),
+    Delivered:   PROJECTS.filter((p) => p.status === "Delivered"),
   };
 
   return (
@@ -29,11 +30,11 @@ export default function ProjectsPage() {
 
       <Hero
         headline="Our Projects"
-        subheadline="MahaRERA-registered plotted developments and residential projects across Vasai and Pune. All projects undergo title diligence before marketing commences."
+        subheadline="Plotted developments and residential projects across Vasai and Pune. All projects undergo title diligence, and RERA registration is obtained before any marketing commences."
         imageSrc="https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=1400&q=80"
         imageAlt="Aerial view of a plotted development layout in Maharashtra"
         variant="minimal"
-        badge="MahaRERA Registered · Title Verified"
+        badge="Title Verified · RERA Compliant Before Launch"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
@@ -45,22 +46,13 @@ export default function ProjectsPage() {
 
           {/* RERA Disclosure */}
           <div className="bg-amber-50 border border-amber-200 rounded-xl px-5 py-4 mb-10 text-sm text-amber-800">
-            <strong>RERA Disclosure:</strong> All projects listed are registered with MahaRERA. Buyers are advised to independently verify registration details, pricing, and project status at{" "}
-            <a
-              href="https://maharera.mahaonline.gov.in"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline font-semibold"
-            >
-              maharera.mahaonline.gov.in
-            </a>{" "}
-            before making any purchase decision. Pricing disclosed is indicative — legally binding pricing as per RERA registration applies.
+            <strong>Disclosure:</strong> Projects listed are at various stages of evaluation and development. RERA registration will be obtained before any marketing or sales activity commences, as required by law. Buyers are advised to independently verify all details before making any purchase decision. Pricing disclosed is indicative only.
           </div>
 
           {/* All projects grid */}
           {PROJECTS.length > 0 ? (
             <div className="space-y-12">
-              {(["Ongoing", "Upcoming", "Delivered"] as const).map((status) => {
+              {(["Ongoing", "Upcoming", "Prospective", "Delivered"] as const).map((status) => {
                 const group = byStatus[status];
                 if (group.length === 0) return null;
                 return (
