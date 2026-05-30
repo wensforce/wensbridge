@@ -72,6 +72,7 @@ export function SiteFooter() {
             </p> */}
             <p className="text-xs text-white/50 leading-relaxed mb-6 max-w-[260px]">
               Real estate builder, developer, and land advisory firm operating across Vasai, Mumbai, and Pune.
+              Society redevelopment advisory in association with Wens Force International Pvt Ltd.
             </p>
             {/* Social Links */}
             {/* <div className="flex items-center gap-3">
@@ -198,6 +199,9 @@ export function SiteFooter() {
               Read full disclaimer
               <ExternalLink className="inline w-2.5 h-2.5 ml-0.5" aria-hidden="true" />
             </Link>
+          </p>
+          <p className="mt-3 text-xs text-white/25">
+            CIN: {COMPANY.cin} &nbsp;·&nbsp; Registered Office: Fort, Mumbai 400001, Maharashtra, India
           </p>
         </div>
       </div>

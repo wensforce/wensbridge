@@ -39,7 +39,7 @@ const TEAM = [
   {
     name:       "Ms. Shabana Sayyad",
     role:       "Director",
-    bio:        "Ms. Shabana Sayyad brings over 14 years of experience in property advisory and investment consulting, having held leadership roles at Square Yards, ANAROCK, and Betterhomes Dubai. Specializing in NRI advisory and resale market strategy,",
+    bio:        "Ms. Shabana Sayyad brings over 14 years of experience in property advisory and investment consulting, having held leadership roles at Square Yards, ANAROCK, and Betterhomes Dubai. She specialises in NRI advisory, cross-border investment structuring, and resale market strategy across the MMR and UAE corridors.",
     // image:      "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=80",
     // linkedin:   "#",    
   },
@@ -53,7 +53,7 @@ const TEAM = [
   {
     name:       "Mr. Hassan Shaikh",
     role:       "CEO",
-    bio:        "Guides overall strategy and operations. Brings 20 years of experience in real estate development, with a focus on plotted layouts and land advisory in Maharashtra.",
+    bio:        "Guides overall strategy and operations. Brings extensive experience in real estate development, technology, and enterprise advisory — with prior engagements across Tata and Reliance group entities — focused on plotted layouts and land advisory in Maharashtra.",
     // image:      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
     // linkedin:   "#",
   },
@@ -120,6 +120,12 @@ export default function AboutPage() {
                   activity commences, in full compliance with applicable real estate regulations
                   in Maharashtra. Our clients include first-time homebuyers, NRIs
                   seeking to invest in India, and family offices evaluating land parcels.
+                </p>
+                <p>
+                  WENSBRIDGE operates in association with <strong>Wens Force International Pvt Ltd</strong>,
+                  which leads our society redevelopment advisory practice — bringing structured
+                  documentation, SRA/MHADA process expertise, and institutional-grade governance
+                  support to housing society committees across Mumbai&apos;s western suburbs.
                 </p>
               </div>
             </div>

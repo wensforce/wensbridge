@@ -8,7 +8,7 @@ import { ArrowRight, MapPin, Shield, Phone } from "lucide-react";
 import { COMPANY } from "@/lib/constants";
 
 const HERO_STATS = [
-  { value: "5+",   label: "Years Active" },
+  { value: "2025", label: "Est." },
   { value: "3",    label: "Cities" },
   { value: "100+", label: "Clients Advised" },
 ];
@@ -76,7 +76,7 @@ export function HomeHero() {
               transition={{ duration: 0.6, delay: 0.18 }}
             >
               Real estate builder and land advisory firm serving buyers, NRIs, and investors across
-              Vasai, Mumbai, and Pune — with every project registered under MahaRERA.
+              Vasai, Mumbai, and Pune — all projects registered with MahaRERA prior to any marketing activity.
             </motion.p>
 
             {/* CTAs */}

@@ -15,7 +15,7 @@ import { HomeProcess } from "@/components/home/HomeProcess";
 export const metadata: Metadata = buildMetadata({
   title: "Real Estate Builders & Land Advisory — Vasai, Mumbai, Pune",
   description:
-    "WENSBRIDGE Pvt Ltd — MahaRERA-registered real estate builder and land advisory firm across Vasai, Mumbai, and Pune. Plotted developments, title diligence, and NRI property services.",
+    "WENSBRIDGE Pvt Ltd — real estate builder and land advisory firm across Vasai, Mumbai, and Pune. Plotted developments registered with MahaRERA prior to marketing, title diligence, and NRI property services.",
   keywords: DEFAULT_KEYWORDS,
   canonical: "/",
 });
