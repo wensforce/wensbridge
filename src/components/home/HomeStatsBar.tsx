@@ -1,7 +1,7 @@
 import { COMPANY } from "@/lib/constants";
 
 const STATS = [
-  { value: "2025", label: "Incorporated",        detail: "Mumbai, Maharashtra" },
+  { value: "2019", label: "Since",        detail: "Mumbai, Maharashtra" },
   { value: "3",    label: "Cities Served",       detail: "Vasai · Mumbai · Pune" },
   { value: "15+", label: "Years\u2019 Experience", detail: "Director\u2019s prior professional roles" },
   { value: "3",    label: "Active Assignments",  detail: "Vasai · Mumbai · Pune" },

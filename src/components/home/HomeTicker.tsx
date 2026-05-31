@@ -1,7 +1,7 @@
 "use client";
 
 const ITEMS = [
-  "Incorporated 2025",
+  "Since 2019: Mumbai, Maharashtra",
   "15+ Years of Director\u2019s Experience",
   "Director\u2019s Advisory: 100+ Engagements",
   "Title-First Approach",

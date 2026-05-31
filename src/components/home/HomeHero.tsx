@@ -8,7 +8,7 @@ import { ArrowRight, MapPin, Shield, Phone } from "lucide-react";
 import { COMPANY } from "@/lib/constants";
 
 const HERO_STATS = [
-  { value: "2025", label: "Est." },
+  { value: "2019", label: "Since" },
   { value: "3",    label: "Cities" },
   { value: "100+", label: "Clients Advised" },
 ];
